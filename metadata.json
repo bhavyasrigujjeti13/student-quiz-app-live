@@ -1,0 +1,6 @@
+{
+  "name": "FolioQuiz — Notes to Interactive Quiz",
+  "description": "Transform class notes and study material into interactive multiple-choice practice quizzes with AI-powered answer explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
